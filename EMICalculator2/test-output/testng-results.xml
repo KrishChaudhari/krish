@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-02T11:59:40 IST" name="EMI_Calculator_Suite" finished-at="2025-11-02T12:00:35 IST" duration-ms="54811">
+    <groups>
+    </groups>
+    <test started-at="2025-11-02T11:59:40 IST" name="Car Loan Tests" finished-at="2025-11-02T11:59:57 IST" duration-ms="17410">
+      <class name="tests.CarLoanTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.reflect.Method)[pri:0, instance:tests.CarLoanTest@27ff5d15]" started-at="2025-11-02T11:59:40 IST" name="setUp" finished-at="2025-11-02T11:59:51 IST" duration-ms="10717" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void tests.CarLoanTest.testCarLoan(java.util.Map)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCarLoan(java.util.Map)[pri:0, instance:tests.CarLoanTest@27ff5d15]" started-at="2025-11-02T11:59:51 IST" name="testCarLoan" data-provider="carLoanData" finished-at="2025-11-02T11:59:54 IST" duration-ms="3399" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{LoanAmount=1500000.0, Tenure=1.0, Interest Rate=9.5, Principal Amount=₹ 6,483, Interest Amount=₹ 11,875}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCarLoan -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.CarLoanTest@27ff5d15]" started-at="2025-11-02T11:59:54 IST" name="tearDown" finished-at="2025-11-02T11:59:57 IST" duration-ms="2716" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCarLoan status=SUCCESS method=CarLoanTest.testCarLoan(java.util.Map)[pri:0, instance:tests.CarLoanTest@27ff5d15] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.CarLoanTest -->
+    </test> <!-- Car Loan Tests -->
+    <test started-at="2025-11-02T11:59:57 IST" name="Home Loan Tests" finished-at="2025-11-02T12:00:12 IST" duration-ms="14940">
+      <class name="tests.HomeLoanTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.reflect.Method)[pri:0, instance:tests.HomeLoanTest@71def8f8]" started-at="2025-11-02T11:59:57 IST" name="setUp" finished-at="2025-11-02T12:00:07 IST" duration-ms="9765" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void tests.HomeLoanTest.testHomeLoan(java.util.Map)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testHomeLoan(java.util.Map)[pri:0, instance:tests.HomeLoanTest@71def8f8]" started-at="2025-11-02T12:00:07 IST" name="testHomeLoan" data-provider="homeLoanData" finished-at="2025-11-02T12:00:09 IST" duration-ms="2016" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{LoanAmount=1000000.0, Tenure=1.0, Interest Rate=8.5, Principal Amount=₹ 1,595, Interest Amount=₹ 7,083}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testHomeLoan -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.HomeLoanTest@71def8f8]" started-at="2025-11-02T12:00:09 IST" name="tearDown" finished-at="2025-11-02T12:00:12 IST" duration-ms="3055" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testHomeLoan status=SUCCESS method=HomeLoanTest.testHomeLoan(java.util.Map)[pri:0, instance:tests.HomeLoanTest@71def8f8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.HomeLoanTest -->
+    </test> <!-- Home Loan Tests -->
+    <test started-at="2025-11-02T12:00:12 IST" name="Loan Calculator Tests" finished-at="2025-11-02T12:00:35 IST" duration-ms="22355">
+      <class name="tests.LoanCalculatorTest">
+        <test-method is-config="true" signature="startReport()[pri:0, instance:tests.LoanCalculatorTest@32ee6fee]" started-at="2025-11-02T11:59:40 IST" name="startReport" finished-at="2025-11-02T11:59:40 IST" duration-ms="168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startReport -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.reflect.Method)[pri:0, instance:tests.LoanCalculatorTest@32ee6fee]" started-at="2025-11-02T12:00:12 IST" name="setUp" finished-at="2025-11-02T12:00:23 IST" duration-ms="10233" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void tests.LoanCalculatorTest.testLoanCalculator(java.util.Map)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoanCalculator(java.util.Map)[pri:0, instance:tests.LoanCalculatorTest@32ee6fee]" started-at="2025-11-02T12:00:23 IST" name="testLoanCalculator" data-provider="loanCalcData" finished-at="2025-11-02T12:00:31 IST" duration-ms="8591" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{LoanAmount=1500000.0, Tenure=1.0, Interest Rate=8.5, Fees=10000.0, Principal Amount=₹ 1,20,204.67, Interest Amount=₹ 10,625.00}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoanCalculator -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoanCalculatorTest@32ee6fee]" started-at="2025-11-02T12:00:31 IST" name="tearDown" finished-at="2025-11-02T12:00:35 IST" duration-ms="3415" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoanCalculator status=SUCCESS method=LoanCalculatorTest.testLoanCalculator(java.util.Map)[pri:0, instance:tests.LoanCalculatorTest@32ee6fee] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="flushReport()[pri:0, instance:tests.LoanCalculatorTest@32ee6fee]" started-at="2025-11-02T12:00:35 IST" name="flushReport" finished-at="2025-11-02T12:00:35 IST" duration-ms="893" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushReport -->
+      </class> <!-- tests.LoanCalculatorTest -->
+    </test> <!-- Loan Calculator Tests -->
+  </suite> <!-- EMI_Calculator_Suite -->
+</testng-results>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="EMI_Calculator_Suite" verbose="1">
+ 
+    <test name="Car Loan Tests">
+        <classes>
+            <class name="tests.CarLoanTest"/>
+        </classes>
+    </test>
+ 
+    <test name="Home Loan Tests">
+        <classes>
+            <class name="tests.HomeLoanTest"/>
+        </classes>
+    </test>
+ 
+    <test name="Loan Calculator Tests">
+        <classes>
+            <class name="tests.LoanCalculatorTest"/>
+        </classes>
+    </test>
+ 
+</suite>
